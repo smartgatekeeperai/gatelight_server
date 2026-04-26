@@ -1,0 +1,6 @@
+|-- .gitignore
+|-- LICENSE
+|-- main.py
+|-- README.md
+|-- RPI_PICO-20251209-v1.27.0.uf2
+|-- sx1278.py
